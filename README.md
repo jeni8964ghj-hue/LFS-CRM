@@ -34,3 +34,7 @@ The web page's file inputs currently allow up to 25 files and 15 MB total. Base6
 - Website: `https://oneservepoint.com/`
 
 The original HTML supplied for this task is retained in `web/` as a reference copy. The APK loads the live website so updates published to the website appear in the app without rebuilding the APK.
+
+
+## Storage permission behavior (updated)
+When Staff selects Upload Document, the app requests the Android media/storage permissions supported by the device, then opens the system document picker. Android 13+ uses media permissions; Android 12 and below uses READ_EXTERNAL_STORAGE. Android's system document picker still controls access to each selected PDF/document. A broad all-files permission is intentionally not requested because Android does not require it for this upload flow.
